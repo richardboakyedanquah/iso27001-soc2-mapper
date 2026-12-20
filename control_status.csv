@@ -1,0 +1,58 @@
+iso_control_id,status,evidence_available,owner
+Clause 5.1,Implemented,Yes,CISO
+Clause 6.1.2,Implemented,Yes,Risk Manager
+Clause 7.4,Partially implemented,No,Communications Lead
+Clause 9.2,Implemented,Yes,Internal Audit
+A.5.1,Implemented,Yes,CISO
+A.5.2,Implemented,Yes,CISO
+A.5.3,Partially implemented,Yes,IT Manager
+A.5.7,Not implemented,No,Security Analyst
+A.5.9,Partially implemented,Yes,IT Manager
+A.5.12,Implemented,No,Data Owner
+A.5.15,Implemented,Yes,IT Manager
+A.5.16,Implemented,Yes,IT Manager
+A.5.17,Implemented,Yes,IT Manager
+A.5.18,Partially implemented,Yes,IT Manager
+A.5.19,Implemented,Yes,Procurement
+A.5.20,Partially implemented,No,Procurement
+A.5.22,Not implemented,No,Procurement
+A.5.24,Implemented,Yes,Security Analyst
+A.5.25,Implemented,Yes,Security Analyst
+A.5.26,Implemented,Yes,Security Analyst
+A.5.27,Partially implemented,No,Security Analyst
+A.5.29,Partially implemented,Yes,Operations Manager
+A.5.30,Partially implemented,No,Operations Manager
+A.5.35,Implemented,Yes,Internal Audit
+A.5.36,Implemented,Yes,Compliance Officer
+A.6.1,Implemented,Yes,HR
+A.6.2,Implemented,Yes,HR
+A.6.3,Partially implemented,Yes,HR
+A.6.4,Implemented,No,HR
+A.6.5,Partially implemented,Yes,HR
+A.6.6,Implemented,Yes,Legal
+A.7.1,Implemented,Yes,Facilities
+A.7.2,Implemented,Yes,Facilities
+A.7.4,Not applicable,No,Facilities
+A.7.10,Partially implemented,No,Facilities
+A.7.14,Implemented,No,IT Manager
+A.8.1,Implemented,Yes,IT Manager
+A.8.2,Partially implemented,Yes,IT Manager
+A.8.3,Implemented,Yes,IT Manager
+A.8.5,Implemented,Yes,IT Manager
+A.8.6,Implemented,Yes,Operations Manager
+A.8.7,Implemented,Yes,Security Analyst
+A.8.8,Partially implemented,Yes,Security Analyst
+A.8.9,Partially implemented,No,IT Manager
+A.8.10,Not implemented,No,Data Owner
+A.8.12,Not implemented,No,Security Analyst
+A.8.13,Implemented,Yes,IT Manager
+A.8.14,Partially implemented,No,Operations Manager
+A.8.15,Implemented,Yes,Security Analyst
+A.8.16,Partially implemented,Yes,Security Analyst
+A.8.20,Implemented,Yes,Network Engineer
+A.8.22,Implemented,Yes,Network Engineer
+A.8.23,Not implemented,No,Network Engineer
+A.8.24,Implemented,Yes,Security Analyst
+A.8.25,Partially implemented,No,Engineering Lead
+A.8.29,Partially implemented,Yes,Engineering Lead
+A.8.32,Implemented,Yes,Engineering Lead
