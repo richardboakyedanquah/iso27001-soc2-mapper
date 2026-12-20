@@ -1,0 +1,58 @@
+iso_control_id,iso_control_name,iso_theme,soc2_criteria,status,evidence_available,owner,score
+Clause 5.1,Leadership and commitment,ISMS clause,CC1.1; CC1.2,Implemented,Yes,CISO,1.00
+Clause 6.1.2,Information security risk assessment,ISMS clause,CC3.1; CC3.2,Implemented,Yes,Risk Manager,1.00
+Clause 7.4,Communication,ISMS clause,CC2.2; CC2.3,Partially implemented,No,Communications Lead,0.50
+Clause 9.2,Internal audit,ISMS clause,CC4.1; CC4.2,Implemented,Yes,Internal Audit,1.00
+A.5.1,Policies for information security,Organizational,CC5.3; CC2.2,Implemented,Yes,CISO,1.00
+A.5.2,Information security roles and responsibilities,Organizational,CC1.3; CC1.5,Implemented,Yes,CISO,1.00
+A.5.3,Segregation of duties,Organizational,CC5.1; CC6.3,Partially implemented,Yes,IT Manager,0.50
+A.5.7,Threat intelligence,Organizational,CC3.2; CC7.2,Not implemented,No,Security Analyst,0.00
+A.5.9,Inventory of information and other associated assets,Organizational,CC6.1,Partially implemented,Yes,IT Manager,0.50
+A.5.12,Classification of information,Organizational,C1.1; CC6.1,Implemented,No,Data Owner,0.50
+A.5.15,Access control,Organizational,CC6.1; CC6.3,Implemented,Yes,IT Manager,1.00
+A.5.16,Identity management,Organizational,CC6.1; CC6.2,Implemented,Yes,IT Manager,1.00
+A.5.17,Authentication information,Organizational,CC6.1,Implemented,Yes,IT Manager,1.00
+A.5.18,Access rights,Organizational,CC6.2; CC6.3,Partially implemented,Yes,IT Manager,0.50
+A.5.19,Information security in supplier relationships,Organizational,CC9.2,Implemented,Yes,Procurement,1.00
+A.5.20,Addressing information security within supplier agreements,Organizational,CC9.2,Partially implemented,No,Procurement,0.50
+A.5.22,"Monitoring, review and change management of supplier services",Organizational,CC9.2,Not implemented,No,Procurement,0.00
+A.5.24,Information security incident management planning and preparation,Organizational,CC7.3; CC7.4,Implemented,Yes,Security Analyst,1.00
+A.5.25,Assessment and decision on information security events,Organizational,CC7.3,Implemented,Yes,Security Analyst,1.00
+A.5.26,Response to information security incidents,Organizational,CC7.4,Implemented,Yes,Security Analyst,1.00
+A.5.27,Learning from information security incidents,Organizational,CC7.5,Partially implemented,No,Security Analyst,0.50
+A.5.29,Information security during disruption,Organizational,A1.2; CC9.1,Partially implemented,Yes,Operations Manager,0.50
+A.5.30,ICT readiness for business continuity,Organizational,A1.2; A1.3,Partially implemented,No,Operations Manager,0.50
+A.5.35,Independent review of information security,Organizational,CC4.1,Implemented,Yes,Internal Audit,1.00
+A.5.36,"Compliance with policies, rules and standards for information security",Organizational,CC4.1; CC4.2,Implemented,Yes,Compliance Officer,1.00
+A.6.1,Screening,People,CC1.4,Implemented,Yes,HR,1.00
+A.6.2,Terms and conditions of employment,People,CC1.4; CC1.5,Implemented,Yes,HR,1.00
+A.6.3,"Information security awareness, education and training",People,CC1.4; CC2.2,Partially implemented,Yes,HR,0.50
+A.6.4,Disciplinary process,People,CC1.5,Implemented,No,HR,0.50
+A.6.5,Responsibilities after termination or change of employment,People,CC6.2; CC6.3,Partially implemented,Yes,HR,0.50
+A.6.6,Confidentiality or non-disclosure agreements,People,C1.1,Implemented,Yes,Legal,1.00
+A.7.1,Physical security perimeters,Physical,CC6.4,Implemented,Yes,Facilities,1.00
+A.7.2,Physical entry,Physical,CC6.4,Implemented,Yes,Facilities,1.00
+A.7.4,Physical security monitoring,Physical,CC6.4,Not applicable,No,Facilities,
+A.7.10,Storage media,Physical,CC6.5; CC6.7,Partially implemented,No,Facilities,0.50
+A.7.14,Secure disposal or re-use of equipment,Physical,CC6.5,Implemented,No,IT Manager,0.50
+A.8.1,User endpoint devices,Technological,CC6.1; CC6.7,Implemented,Yes,IT Manager,1.00
+A.8.2,Privileged access rights,Technological,CC6.1; CC6.3,Partially implemented,Yes,IT Manager,0.50
+A.8.3,Information access restriction,Technological,CC6.1; CC6.3,Implemented,Yes,IT Manager,1.00
+A.8.5,Secure authentication,Technological,CC6.1,Implemented,Yes,IT Manager,1.00
+A.8.6,Capacity management,Technological,A1.1,Implemented,Yes,Operations Manager,1.00
+A.8.7,Protection against malware,Technological,CC6.8,Implemented,Yes,Security Analyst,1.00
+A.8.8,Management of technical vulnerabilities,Technological,CC7.1,Partially implemented,Yes,Security Analyst,0.50
+A.8.9,Configuration management,Technological,CC7.1; CC8.1,Partially implemented,No,IT Manager,0.50
+A.8.10,Information deletion,Technological,C1.2,Not implemented,No,Data Owner,0.00
+A.8.12,Data leakage prevention,Technological,CC6.7; C1.1,Not implemented,No,Security Analyst,0.00
+A.8.13,Information backup,Technological,A1.2; A1.3,Implemented,Yes,IT Manager,1.00
+A.8.14,Redundancy of information processing facilities,Technological,A1.2,Partially implemented,No,Operations Manager,0.50
+A.8.15,Logging,Technological,CC7.2,Implemented,Yes,Security Analyst,1.00
+A.8.16,Monitoring activities,Technological,CC7.2; CC7.3,Partially implemented,Yes,Security Analyst,0.50
+A.8.20,Networks security,Technological,CC6.6,Implemented,Yes,Network Engineer,1.00
+A.8.22,Segregation of networks,Technological,CC6.6,Implemented,Yes,Network Engineer,1.00
+A.8.23,Web filtering,Technological,CC6.6; CC6.8,Not implemented,No,Network Engineer,0.00
+A.8.24,Use of cryptography,Technological,CC6.1; CC6.7,Implemented,Yes,Security Analyst,1.00
+A.8.25,Secure development life cycle,Technological,CC8.1,Partially implemented,No,Engineering Lead,0.50
+A.8.29,Security testing in development and acceptance,Technological,CC8.1,Partially implemented,Yes,Engineering Lead,0.50
+A.8.32,Change management,Technological,CC8.1,Implemented,Yes,Engineering Lead,1.00
